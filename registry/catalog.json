@@ -1,0 +1,23 @@
+{
+  "repository": "rexontop/quetzal-js",
+  "branch": "main",
+  "items": [
+    {
+      "id": "quetzal-js",
+      "type": "theme",
+      "name": "Quetzal (Paper B&W Port)",
+      "version": "1.1.0-1.15.2",
+      "author": "Custom ptero-js port",
+      "license": "MIT",
+      "description": "Clean monochrome black-and-white Paper aesthetic with Hanken Grotesk and JetBrains Mono built for ptero-js.",
+      "basePath": "themes/quetzal-js",
+      "compatibleVersions": [
+        "1.15.2"
+      ],
+      "files": [
+        "manifest.json",
+        "theme.css"
+      ]
+    }
+  ]
+}
